@@ -1,0 +1,2 @@
+../results/async_noplan.txt: 8896 of 16384 MCI-on patients cured (54.3%)
+../results/async_ttib0.txt: 16384 of 16384 MCI-on patients cured (100.0%)

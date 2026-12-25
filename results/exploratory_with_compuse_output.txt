@@ -1,0 +1,21 @@
+interventions enumerated: 12288; patients (MCI on): 16384
+
+[no comorbidity] curable: 100.0%  mean min cost 0.28  mean #habits 0.28  (extra cost vs none: +0.00)
+  #habits in optimal plan: 0:11744 1:4640 
+  universal plan cost 1.0 -> value of personalisation 0.72; universal plan: compuse=1
+  habits used most in optimal plans: compuse=1(28%)
+
+[arthritis] curable: 100.0%  mean min cost 0.28  mean #habits 0.28  (extra cost vs none: +0.00)
+  #habits in optimal plan: 0:11744 1:4640 
+  universal plan cost 1.0 -> value of personalisation 0.72; universal plan: compuse=1
+  habits used most in optimal plans: compuse=1(28%)
+
+[insomnia] curable: 100.0%  mean min cost 0.28  mean #habits 0.28  (extra cost vs none: +0.00)
+  #habits in optimal plan: 0:11744 1:4640 
+  universal plan cost 1.0 -> value of personalisation 0.72; universal plan: compuse=1
+  habits used most in optimal plans: compuse=1(28%)
+
+[arthritis+insomnia] curable: 100.0%  mean min cost 0.28  mean #habits 0.28  (extra cost vs none: +0.00)
+  #habits in optimal plan: 0:11744 1:4640 
+  universal plan cost 1.0 -> value of personalisation 0.72; universal plan: compuse=1
+  habits used most in optimal plans: compuse=1(28%)

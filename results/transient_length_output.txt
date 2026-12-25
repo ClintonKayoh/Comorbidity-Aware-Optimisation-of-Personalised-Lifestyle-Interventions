@@ -1,0 +1,3 @@
+longest transient into a fixed point over all plans and all 71 networks: 9 steps
+over all plans, original network only: 6 steps
+original network with no plan: 5 steps

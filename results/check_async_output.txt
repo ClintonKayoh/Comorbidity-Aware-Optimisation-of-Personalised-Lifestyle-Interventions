@@ -1,0 +1,2 @@
+no plan: Python cures 179/300 sampled patients; agrees with C on 300/300
+ttib=0: Python cures 300/300 sampled patients; agrees with C on 300/300

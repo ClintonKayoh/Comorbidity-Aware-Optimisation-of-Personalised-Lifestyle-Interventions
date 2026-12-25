@@ -1,0 +1,22 @@
+
+Model-robust: 7360 patients need 2+ habits. Links whose correctness alone decides it (patients rescued to 1 habit if that link is trusted):
+   mci            rule, input wsq3          fixed at 0 :   7360 patients (100%)
+
+Combined (sync and async, all networks): 9056 patients need 2+ habits. Links whose correctness alone decides it (patients rescued to 1 habit if that link is trusted):
+   mci            rule, input wsq3          fixed at 0 :   9056 patients (100%)
+
+Mechanism (model-robust, synchronous). For profiles needing 2 habits: for each single habit, the variants in which it fails
+(counted over those profiles; a habit 'works except in v' if it fails ONLY in variant v)
+  numtrans      =1: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 7328; fails in the original network for 4640; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [waso<-sleeplatency@1: 7152]
+  oohhours      =1: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 7328; fails in the original network for 4640; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [waso<-sleeplatency@1: 7152]
+  numwalks      =1: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 7328; fails in the original network for 5888; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [wsq3<-meanws@0: 7360]
+  meanws        =1: fails only in the critical variant for 1056 of 7360 profiles; fails in the critical variant for 7360; fails in the original network for 0; variants where it fails most often: [wsq3<-meanws@0: 6304]
+  wsq3          =1: fails only in the critical variant for 7360 of 7360 profiles; fails in the critical variant for 7360; fails in the original network for 0; variants where it fails most often:
+  wscv          =0: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 7360; fails in the original network for 4864; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [waso<-sleeplatency@1: 7232]
+  wssigma       =0: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 7360; fails in the original network for 4224; variants where it fails most often: [mci<-sleeplivroom@1: 7008] [mci<-waso@1: 7008] [waso<-sleeplatency@1: 6720]
+  sleeplivroom  =0: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 2016; fails in the original network for 1504; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [waso<-sleeplatency@1: 4864]
+  ttib          =0: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 0; fails in the original network for 0; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [sleeplivroom<-timeasleep@1: 7152]
+  ttib          =1: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 6032; fails in the original network for 4512; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [waso<-sleeplatency@1: 7152]
+  timeasleep    =1: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 4016; fails in the original network for 3008; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [sleeplivroom<-ttib@0: 7152]
+  waso          =0: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 5248; fails in the original network for 2944; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [sleeplivroom<-ttib@0: 4816]
+  sleeplatency  =0: fails only in the critical variant for 0 of 7360 profiles; fails in the critical variant for 5312; fails in the original network for 3136; variants where it fails most often: [mci<-sleeplivroom@1: 7360] [mci<-waso@1: 7360] [waso<-sleeplatency@1: 7152]

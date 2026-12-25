@@ -1,0 +1,4 @@
+variants: 70
+MCI-on patients: 16384; with a working plan: 16384; none within 4 habits: 0
+mean minimum cost (patients with a plan): 5.858
+cost distribution: 0:80 1:288 2:220 3:1260 4:2440 5:2400 6:4192 7:1632 8:1712 9:2160

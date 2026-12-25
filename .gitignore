@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+c/analysis
+c/critical_links
+c/exact_fixedpoint
+c/tolerance_sweep
+c/dump_async
+c/exploratory_with_compuse
+c/transient_length
+c/intervention_set
+c/two_errors

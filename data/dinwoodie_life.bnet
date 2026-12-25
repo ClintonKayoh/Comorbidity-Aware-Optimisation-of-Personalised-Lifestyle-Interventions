@@ -1,0 +1,19 @@
+targets, factors
+# Life-kinetics Boolean network of Dinwoodie (2016), Figure 4, transcribed from the paper.
+# Dinwoodie, I. H. (2016). Computational methods for asynchronous basins.
+# Discrete and Continuous Dynamical Systems - Series B, 21(10), 3391-3405. doi:10.3934/dcdsb.2016103
+mci,          !wsq3 & !compuse & (!waso & sleeplivroom | waso)
+numtrans,     numfir
+numfir,       !numtrans & (!sleeplivroom & !wsq3 | sleeplivroom) | numtrans
+oohhours,     !ttib & (!sleeplivroom & (numfir & numwalks | !numfir) | sleeplivroom)
+wsq3,         !meanws & !numwalks & !mci | meanws
+meanws,       wsq3 & (wscv & wssigma | !wscv)
+numwalks,     wssigma & !wscv
+wscv,         wssigma & (!meanws | meanws & mci)
+ttib,         timeasleep
+wssigma,      wscv & meanws
+timeasleep,   ttib
+sleeplivroom, timeasleep & !ttib
+waso,         sleeplatency & ttib
+compuse,      !mci & wssigma
+sleeplatency, waso & ttib

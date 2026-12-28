@@ -1,0 +1,8 @@
+attractors: 52 | fixed points: 7 | 2-cycles: 45
+fixed points with MCI off: 6 | 2-cycles with MCI off: 33
+basin size of steady state 01101 10000 00000: 3456 (paper: 3456)
+states where this transcription and /home/claude/repos/pyboolnet/pyboolnet/repository/dinwoodie_life/dinwoodie_life.bnet disagree: 0 of 32768
+2-cycles in which ttib (and timeasleep) oscillate: 10 of 45
+nodes that oscillate in the remaining 2-cycles: {'meanws': 28, 'numwalks': 24, 'wscv': 24, 'wssigma': 24, 'waso': 16, 'compuse': 20, 'sleeplatency': 16, 'mci': 8, 'numtrans': 19, 'numfir': 19, 'wsq3': 8, 'oohhours': 3}
+2-cycles in which a sleep loop (ttib/timeasleep or waso/sleeplatency) oscillates: 26 of 45
+MCI-positive profiles with ttib != timeasleep: 8192 of 16384

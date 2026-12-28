@@ -1,0 +1,39 @@
+labelled scenarios (including nominal): 71
+  mci<-waso@1 induces the same network as mci<-sleeplivroom@1
+  mci<-compuse@1 induces the same network as mci<-wsq3@1
+  numfir<-wsq3@0 induces the same network as numfir<-numtrans@1
+  numfir<-sleeplivroom@1 induces the same network as numfir<-numtrans@1
+  oohhours<-numwalks@1 induces the same network as oohhours<-numfir@0
+  oohhours<-sleeplivroom@1 induces the same network as oohhours<-numfir@0
+  wsq3<-numwalks@1 induces the same network as wsq3<-mci@1
+  meanws<-wssigma@1 induces the same network as meanws<-wscv@0
+  numwalks<-wssigma@0 induces the same network as numwalks<-wscv@1
+  wscv<-meanws@0 induces the same network as wscv<-mci@1
+  wssigma<-wscv@0 induces the same network as wssigma<-meanws@0
+  sleeplivroom<-timeasleep@0 induces the same network as sleeplivroom<-ttib@1
+  waso<-sleeplatency@0 induces the same network as waso<-ttib@0
+  compuse<-wssigma@0 induces the same network as compuse<-mci@1
+  sleeplatency<-waso@0 induces the same network as sleeplatency<-ttib@0
+distinct non-nominal network functions: 55 (family of 56 including nominal)
+
+strict model-robust on the DEDUPLICATED family: mean cost 2.8242, habits 0/1/2 = 2016/7008/7360
+  (labelled family gave mean 2.8240, habits 2016/7008/7360)
+
+tolerance sweep, permitted failing DISTINCT networks k (baseline costs, no comorbidity):
+   k    mean cost     two-habit profiles
+   0       2.8242                   7360
+   1       1.6738                      0
+   2       0.9336                      0
+   3       0.6621                      0
+   4       0.5225                      0
+   5       0.4551                      0
+   7       0.3809                      0
+  10       0.3750                      0
+  14       0.3750                      0
+  20       0.3750                      0
+  55       0.3750                      0
+
+leave-one-out on the deduplicated family (model-robust two-habit profiles):
+  profiles with no single-habit robust plan: 7360
+  excluding mci<-wsq3@0 rescues 7360 profiles
+  excluding mci<-sleeplivroom@1 rescues 1488 profiles

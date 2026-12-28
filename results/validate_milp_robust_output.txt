@@ -1,0 +1,14 @@
+edge-removal variants: 70
+patient 10811: exact 4.0, MILP 4.0 (Optimal), 459.4s
+patient 27393: exact 9.0, MILP 9.0 (Optimal), 231.9s
+patient 27397: exact 8.0, MILP 8.0 (Optimal), 131.0s
+patient 18433: exact 4.0, MILP 4.0 (Optimal), 319.7s
+patient 31399: exact 3.0, MILP 3.0 (Optimal), 173.1s
+patient 14157: exact 9.0, MILP 9.0 (Optimal), 96.6s
+patient 31107: exact 9.0, MILP 9.0 (Optimal), 82.7s
+patient 12031: exact 1.0, MILP 1.0 (Optimal), 46.1s
+patient 15471: exact 5.0, MILP 5.0 (Optimal), 59.8s
+patient 209: exact 7.0, MILP 7.0 (Optimal), 228.7s
+patient 925: exact 5.0, MILP 5.0 (Optimal), 62.2s
+patient 24317: exact 3.0, MILP 3.0 (Optimal), 104.5s
+model-robust: MILP optimum = exact enumeration for 12/12 patients; time mean 166.3s, max 459.4s

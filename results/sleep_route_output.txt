@@ -1,0 +1,10 @@
+distinct variants: 55; critical walking index 1; sleep-route index 4 (mci<-sleeplivroom@1)
+two-habit profiles: 7360; rescued by setting aside the sleep-route network: 1488; still blocked: 5872
+
+among the still-blocked profiles, variants that block at least one otherwise-viable single habit:
+  mci          <- wsq3         @0 : blocks for 5872 profiles   <-- critical walking error
+  wsq3         <- meanws       @0 : blocks for 5168 profiles
+  timeasleep   <- ttib         @1 : blocks for 4368 profiles
+  sleeplivroom <- ttib         @0 : blocks for 4432 profiles
+  sleeplivroom <- timeasleep   @1 : blocks for 5872 profiles
+  waso         <- sleeplatency @1 : blocks for 5616 profiles

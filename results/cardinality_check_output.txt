@@ -1,0 +1,2 @@
+Nominal      : profiles where the cost-optimal plan uses MORE habits than the minimum feasible: 0 of 16384
+Model-robust : profiles where the cost-optimal plan uses MORE habits than the minimum feasible: 0 of 16384

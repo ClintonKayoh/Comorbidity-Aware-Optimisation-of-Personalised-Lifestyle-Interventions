@@ -1,0 +1,7 @@
+networks in U2: 2451 (1 original + 70 single + 2380 double)
+networks in which no plan works for any profile: 2 (listed in results/two_errors_impossible_pairs.txt)
+[none     ] profiles curable in ALL of U2: 0 of 16384; most robust plan per profile: mean failing networks 2.00 of 2451 (0.08%), mean cost of cheapest most-robust plan 5.4766, habits 0/1/2/3/4 0/0/4288/12096/0
+[arthritis] profiles curable in ALL of U2: 0 of 16384; most robust plan per profile: mean failing networks 2.00 of 2451 (0.08%), mean cost of cheapest most-robust plan 11.4766, habits 0/1/2/3/4 0/0/4288/12096/0
+[insomnia ] profiles curable in ALL of U2: 0 of 16384; most robust plan per profile: mean failing networks 2.00 of 2451 (0.08%), mean cost of cheapest most-robust plan 10.4297, habits 0/1/2/3/4 0/0/4288/12096/0
+[both     ] profiles curable in ALL of U2: 0 of 16384; most robust plan per profile: mean failing networks 2.00 of 2451 (0.08%), mean cost of cheapest most-robust plan 16.4297, habits 0/1/2/3/4 0/0/4288/12096/0
+minimum number of failing networks per profile: min 2, max 2; distribution: 2:16384

@@ -1,0 +1,62 @@
+labelled stuck-at scenarios: 70; distinct network functions: 55
+  variant curing every patient with no plan: mci <- wsq3 stuck at 1
+  variant curing every patient with no plan: wsq3 <- mci stuck at 0
+  variant curing every patient with no plan: wsq3 <- meanws stuck at 1
+  variant curing every patient with no plan: ttib <- timeasleep stuck at 0
+  variant curing every patient with no plan: timeasleep <- ttib stuck at 0
+variants: 55; with no plan the original network cures 11744 of 16384 MCI-positive profiles
+variants curing more profiles with no plan: 18; fewer: 13; the same number: 24; all profiles: 5
+
+tolerance  profile    mean cost      PoR   habits 0/1/2/3/4
+nominal    none          0.3750   0.0000  11744/4640/0/0/0
+nominal    arthritis     0.3750   0.0000  11744/4640/0/0/0
+nominal    insomnia      0.8496   0.0000  11744/4640/0/0/0
+nominal    both          1.1250   0.0000  11744/4640/0/0/0
+0          none          2.8242   2.4492   2016/7008/7360/0/0
+0          arthritis     6.6680   6.2930   2016/7008/7360/0/0
+0          insomnia      4.5293   3.6797   2016/7008/7360/0/0
+0          both          8.3789   7.2539   2016/7008/7360/0/0
+1          none          1.6738   1.2988   2928/13456/0/0/0
+1          arthritis     1.6738   1.2988   2928/7008/6448/0/0
+1          insomnia      2.4639   1.6143   2928/13456/0/0/0
+1          both          5.0127   3.8877   2928/13456/0/0/0
+2          none          0.9336   0.5586   7248/9136/0/0/0
+2          arthritis     0.9336   0.5586   7248/7744/1392/0/0
+2          insomnia      1.6729   0.8232   7248/9136/0/0/0
+2          both          2.7891   1.6641   7248/9136/0/0/0
+3          none          0.6621   0.2871   8864/7520/0/0/0
+3          arthritis     0.6621   0.2871   8864/7520/0/0/0
+3          insomnia      1.3770   0.5273   8864/7520/0/0/0
+3          both          1.9863   0.8613   8864/7520/0/0/0
+4          none          0.5225   0.1475   9744/6640/0/0/0
+4          arthritis     0.5225   0.1475   9744/6640/0/0/0
+4          insomnia      1.2158   0.3662   9744/6640/0/0/0
+4          both          1.5674   0.4424   9744/6640/0/0/0
+5          none          0.4551   0.0801  10560/5824/0/0/0
+5          arthritis     0.4551   0.0801  10560/5824/0/0/0
+5          insomnia      1.0664   0.2168  10560/5824/0/0/0
+5          both          1.3652   0.2402  10560/5824/0/0/0
+7          none          0.3809   0.0059  11648/4736/0/0/0
+7          arthritis     0.3809   0.0059  11648/4736/0/0/0
+7          insomnia      0.8672   0.0176  11648/4736/0/0/0
+7          both          1.1426   0.0176  11648/4736/0/0/0
+10         none          0.3750   0.0000  11744/4640/0/0/0
+10         arthritis     0.3750   0.0000  11744/4640/0/0/0
+10         insomnia      0.8496   0.0000  11744/4640/0/0/0
+10         both          1.1250   0.0000  11744/4640/0/0/0
+14         none          0.3750   0.0000  11744/4640/0/0/0
+14         arthritis     0.3750   0.0000  11744/4640/0/0/0
+14         insomnia      0.8496   0.0000  11744/4640/0/0/0
+14         both          1.1250   0.0000  11744/4640/0/0/0
+21         none          0.3750   0.0000  11744/4640/0/0/0
+21         arthritis     0.3750   0.0000  11744/4640/0/0/0
+21         insomnia      0.8496   0.0000  11744/4640/0/0/0
+21         both          1.1250   0.0000  11744/4640/0/0/0
+35         none          0.3750   0.0000  11744/4640/0/0/0
+35         arthritis     0.3750   0.0000  11744/4640/0/0/0
+35         insomnia      0.8496   0.0000  11744/4640/0/0/0
+35         both          1.1250   0.0000  11744/4640/0/0/0
+55         none          0.3750   0.0000  11744/4640/0/0/0
+55         arthritis     0.3750   0.0000  11744/4640/0/0/0
+55         insomnia      0.8496   0.0000  11744/4640/0/0/0
+55         both          1.1250   0.0000  11744/4640/0/0/0

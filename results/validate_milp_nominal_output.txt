@@ -1,0 +1,1 @@
+nominal: MILP optimum = enumeration optimum for 60/60 patients; MILP time mean 0.12s, max 0.23s

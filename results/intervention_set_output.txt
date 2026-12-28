@@ -1,0 +1,9 @@
+all 13 options                 nominal      reachable  16384 of 16384 (100.0%)  mean cost 0.3750  habits 0/1/2/3/4 11744/4640/0/0/0
+all 13 options                 model-robust reachable  16384 of 16384 (100.0%)  mean cost 2.8242  habits 0/1/2/3/4 2016/7008/7360/0/0
+no time-in-bed options         nominal      reachable  16384 of 16384 (100.0%)  mean cost 0.3750  habits 0/1/2/3/4 11744/4640/0/0/0
+no time-in-bed options         model-robust reachable  16384 of 16384 (100.0%)  mean cost 2.8242  habits 0/1/2/3/4 2016/7008/7360/0/0
+sleep options only             nominal      reachable  16384 of 16384 (100.0%)  mean cost 0.3750  habits 0/1/2/3/4 11744/4640/0/0/0
+sleep options only             model-robust reachable   5632 of 16384 (34.4%)  mean cost 0.8239  habits 0/1/2/3/4 2016/3616/0/0/0
+walking/activity options only  nominal      reachable  16384 of 16384 (100.0%)  mean cost 0.8496  habits 0/1/2/3/4 11744/4640/0/0/0
+walking/activity options only  model-robust reachable   5536 of 16384 (33.8%)  mean cost 1.9075  habits 0/1/2/3/4 2016/3520/0/0/0
+model-robust: profiles that neither sleep-only nor walking/activity-only plans can serve: 7360 of 16384 (44.9%)

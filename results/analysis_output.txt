@@ -1,0 +1,121 @@
+plans: 1026   variants: 70   patients (MCI on): 16384
+
+=== PART 1: optimal plans under each requirement (baseline costs) ===
+
+-- Nominal --
+[none     ] curable 100.0%  mean cost  0.38 [exact 0.3750, price of robustness 0.0000] (cost of comorbidity +0.00)  habits 0/1/2/3/4: 11744/4640/0/0/0  distinct plans 3
+             universal plan (cost 2, value of personalisation 1.62): ttib=0
+             most common optimal plans: [(nothing)] 72%; [sleeplivroom=0] 19%; [ttib=0] 9%;
+             share of patients whose optimal plan contains each habit: sleeplivroom=0 19.14%; ttib=0 9.18%;
+[arthritis] curable 100.0%  mean cost  0.38 [exact 0.3750, price of robustness 0.0000] (cost of comorbidity +0.00)  habits 0/1/2/3/4: 11744/4640/0/0/0  distinct plans 3
+             universal plan (cost 2, value of personalisation 1.62): ttib=0
+[insomnia ] curable 100.0%  mean cost  0.85 [exact 0.8496, price of robustness 0.0000] (cost of comorbidity +0.47)  habits 0/1/2/3/4: 11744/4640/0/0/0  distinct plans 2
+             universal plan (cost 3, value of personalisation 2.15): meanws=1
+[both     ] curable 100.0%  mean cost  1.12 [exact 1.1250, price of robustness 0.0000] (cost of comorbidity +0.75)  habits 0/1/2/3/4: 11744/4640/0/0/0  distinct plans 4
+             universal plan (cost 6, value of personalisation 4.88): ttib=0
+             most common optimal plans: [(nothing)] 72%; [sleeplivroom=0] 19%; [ttib=0] 9%; [wssigma=0] 1%;
+             share of patients whose optimal plan contains each habit: wssigma=0 0.59%; sleeplivroom=0 19.14%; ttib=0 8.59%;
+
+-- Timing-robust --
+[none     ] curable 100.0%  mean cost  0.96 [exact 0.9590, price of robustness 0.5840] (cost of comorbidity +0.00)  habits 0/1/2/3/4: 8160/8224/0/0/0  distinct plans 3
+             universal plan (cost 2, value of personalisation 1.04): ttib=0
+             most common optimal plans: [(nothing)] 50%; [ttib=0] 46%; [sleeplivroom=0] 4%;
+             share of patients whose optimal plan contains each habit: sleeplivroom=0 4.49%; ttib=0 45.70%;
+[arthritis] curable 100.0%  mean cost  0.96 [exact 0.9590, price of robustness 0.5840] (cost of comorbidity +0.00)  habits 0/1/2/3/4: 8160/8224/0/0/0  distinct plans 3
+             universal plan (cost 2, value of personalisation 1.04): ttib=0
+[insomnia ] curable 100.0%  mean cost  1.51 [exact 1.5059, price of robustness 0.6562] (cost of comorbidity +0.55)  habits 0/1/2/3/4: 8160/8224/0/0/0  distinct plans 2
+             universal plan (cost 3, value of personalisation 1.49): meanws=1
+[both     ] curable 100.0%  mean cost  2.88 [exact 2.8770, price of robustness 1.7520] (cost of comorbidity +1.92)  habits 0/1/2/3/4: 8160/8224/0/0/0  distinct plans 4
+             universal plan (cost 6, value of personalisation 3.12): ttib=0
+             most common optimal plans: [(nothing)] 50%; [ttib=0] 42%; [sleeplivroom=0] 4%; [wscv=0] 4%;
+             share of patients whose optimal plan contains each habit: wscv=0 3.52%; sleeplivroom=0 4.49%; ttib=0 42.19%;
+
+-- Model-robust --
+[none     ] curable 100.0%  mean cost  2.82 [exact 2.8242, price of robustness 2.4492] (cost of comorbidity +0.00)  habits 0/1/2/3/4: 2016/7008/7360/0/0  distinct plans 7
+             universal plan (cost 5, value of personalisation 2.18): meanws=1 + ttib=0
+             most common optimal plans: [meanws=1 + sleeplivroom=0] 33%; [meanws=1] 21%; [sleeplivroom=0] 16%; [(nothing)] 12%;
+             share of patients whose optimal plan contains each habit: meanws=1 65.43%; wsq3=1 0.20%; sleeplivroom=0 48.44%; ttib=0 18.55%;
+[arthritis] curable 100.0%  mean cost  6.67 [exact 6.6680, price of robustness 6.2930] (cost of comorbidity +3.84)  habits 0/1/2/3/4: 2016/7008/7360/0/0  distinct plans 10
+             universal plan (cost 11, value of personalisation 4.33): meanws=1 + ttib=0
+[insomnia ] curable 100.0%  mean cost  4.53 [exact 4.5293, price of robustness 3.6797] (cost of comorbidity +1.71)  habits 0/1/2/3/4: 2016/7008/7360/0/0  distinct plans 7
+             universal plan (cost 9, value of personalisation 4.47): meanws=1 + ttib=0
+[both     ] curable 100.0%  mean cost  8.38 [exact 8.3789, price of robustness 7.2539] (cost of comorbidity +5.55)  habits 0/1/2/3/4: 2016/7008/7360/0/0  distinct plans 10
+             universal plan (cost 15, value of personalisation 6.62): meanws=1 + ttib=0
+             most common optimal plans: [meanws=1 + sleeplivroom=0] 31%; [meanws=1] 20%; [sleeplivroom=0] 16%; [(nothing)] 12%;
+             share of patients whose optimal plan contains each habit: meanws=1 62.30%; wsq3=1 0.20%; wssigma=0 3.12%; sleeplivroom=0 48.44%; ttib=0 18.55%;
+
+-- Combined (timing + model) --
+[none     ] curable 100.0%  mean cost  3.68 [exact 3.6816, price of robustness 3.3066] (cost of comorbidity +0.00)  habits 0/1/2/3/4: 960/6368/9056/0/0  distinct plans 7
+             universal plan (cost 5, value of personalisation 1.32): meanws=1 + ttib=0
+             most common optimal plans: [meanws=1 + ttib=0] 46%; [meanws=1] 25%; [ttib=0] 11%; [meanws=1 + sleeplivroom=0] 10%;
+             share of patients whose optimal plan contains each habit: meanws=1 80.66%; wsq3=1 0.59%; sleeplivroom=0 11.91%; ttib=0 56.25%;
+[arthritis] curable 100.0%  mean cost  8.37 [exact 8.3721, price of robustness 7.9971] (cost of comorbidity +4.69)  habits 0/1/2/3/4: 960/6320/9104/0/0  distinct plans 10
+             universal plan (cost 11, value of personalisation 2.63): meanws=1 + ttib=0
+[insomnia ] curable 100.0%  mean cost  6.17 [exact 6.1699, price of robustness 5.3203] (cost of comorbidity +2.49)  habits 0/1/2/3/4: 960/6368/9056/0/0  distinct plans 7
+             universal plan (cost 9, value of personalisation 2.83): meanws=1 + ttib=0
+[both     ] curable 100.0%  mean cost 10.87 [exact 10.8662, price of robustness 9.7412] (cost of comorbidity +7.18)  habits 0/1/2/3/4: 960/6368/9056/0/0  distinct plans 10
+             universal plan (cost 15, value of personalisation 4.13): meanws=1 + ttib=0
+             most common optimal plans: [meanws=1 + ttib=0] 42%; [meanws=1] 23%; [ttib=0] 11%; [meanws=1 + sleeplivroom=0] 9%;
+             share of patients whose optimal plan contains each habit: meanws=1 74.71%; wsq3=1 0.59%; wscv=0 5.96%; sleeplivroom=0 11.91%; ttib=0 56.25%;
+
+=== Nesting check (patients whose optimal cost under the stricter criterion is LOWER) ===
+  Timing-robust vs Nominal [none]: 0
+  Timing-robust vs Nominal [arthritis]: 0
+  Timing-robust vs Nominal [insomnia]: 0
+  Timing-robust vs Nominal [both]: 0
+  Model-robust vs Nominal [none]: 0
+  Model-robust vs Nominal [arthritis]: 0
+  Model-robust vs Nominal [insomnia]: 0
+  Model-robust vs Nominal [both]: 0
+  Combined (timing + model) vs Timing-robust [none]: 0
+  Combined (timing + model) vs Timing-robust [arthritis]: 0
+  Combined (timing + model) vs Timing-robust [insomnia]: 0
+  Combined (timing + model) vs Timing-robust [both]: 0
+  Combined (timing + model) vs Model-robust [none]: 0
+  Combined (timing + model) vs Model-robust [arthritis]: 0
+  Combined (timing + model) vs Model-robust [insomnia]: 0
+  Combined (timing + model) vs Model-robust [both]: 0
+
+=== Ties among cheapest plans (baseline costs, no comorbidity) ===
+Nominal                    profiles with >1 cheapest plan: 2704 (16.5%); walking/activity habit in every cheapest plan: 0.0%, in some: 0.0%; meanws=1 in every: 0.0%, in some: 0.0%; plans cheapest for at least one profile: 6; two-habit profiles whose every cheapest plan has one walking/activity and one sleep habit: 0 of 0
+Timing-robust              profiles with >1 cheapest plan: 6016 (36.7%); walking/activity habit in every cheapest plan: 0.0%, in some: 0.0%; meanws=1 in every: 0.0%, in some: 0.0%; plans cheapest for at least one profile: 6; two-habit profiles whose every cheapest plan has one walking/activity and one sleep habit: 0 of 0
+Model-robust               profiles with >1 cheapest plan: 12400 (75.7%); walking/activity habit in every cheapest plan: 65.6%, in some: 65.6%; meanws=1 in every: 0.0%, in some: 65.4%; plans cheapest for at least one profile: 24; two-habit profiles whose every cheapest plan has one walking/activity and one sleep habit: 7360 of 7360
+Combined (timing + model)  profiles with >1 cheapest plan: 14176 (86.5%); walking/activity habit in every cheapest plan: 81.2%, in some: 81.2%; meanws=1 in every: 0.0%, in some: 80.7%; plans cheapest for at least one profile: 24; two-habit profiles whose every cheapest plan has one walking/activity and one sleep habit: 9056 of 9056
+
+=== PART 2: critical links (variants in which some patients need 2+ habits) ===
+link stuck (rule <- input fixed to value)          sync: #pts sync+async: #pts
+(original network)                                          0            0
+
+=== PART 3: cost sensitivity ===
+
+Scenario A: insomnia does not make 'less time in bed' harder (sleep restriction is an insomnia therapy)
+  Nominal                    cost of comorbidity A/I/both: +0.00 +0.19 +0.19
+  Timing-robust              cost of comorbidity A/I/both: +0.00 +0.04 +0.04
+  Model-robust               cost of comorbidity A/I/both: +3.84 +0.48 +4.33
+  Combined (timing + model)  cost of comorbidity A/I/both: +4.69 +0.12 +4.81
+
+(random cost vectors read from results/random_costs.csv)
+
+Nominal, 40 random cost draws:
+  [none     ] cost of comorbidity mean +0.00 (range +0.00 to +0.00); profiles whose plan is also cheapest at baseline costs: 81%
+  [arthritis] cost of comorbidity mean +0.04 (range +0.00 to +0.23); profiles whose plan is also cheapest at baseline costs: 85%
+  [insomnia ] cost of comorbidity mean +0.09 (range +0.00 to +0.41); profiles whose plan is also cheapest at baseline costs: 100%
+  [both     ] cost of comorbidity mean +0.53 (range +0.18 to +1.00); profiles whose plan is also cheapest at baseline costs: 79%
+
+Timing-robust, 40 random cost draws:
+  [none     ] cost of comorbidity mean +0.00 (range +0.00 to +0.00); profiles whose plan is also cheapest at baseline costs: 75%
+  [arthritis] cost of comorbidity mean +0.09 (range +0.00 to +0.35); profiles whose plan is also cheapest at baseline costs: 93%
+  [insomnia ] cost of comorbidity mean +0.15 (range +0.00 to +0.72); profiles whose plan is also cheapest at baseline costs: 100%
+  [both     ] cost of comorbidity mean +0.95 (range +0.32 to +1.66); profiles whose plan is also cheapest at baseline costs: 72%
+
+Model-robust, 40 random cost draws:
+  [none     ] cost of comorbidity mean +0.00 (range +0.00 to +0.00); profiles whose plan is also cheapest at baseline costs: 65%
+  [arthritis] cost of comorbidity mean +1.66 (range +0.42 to +4.67); profiles whose plan is also cheapest at baseline costs: 63%
+  [insomnia ] cost of comorbidity mean +1.50 (range +0.45 to +2.45); profiles whose plan is also cheapest at baseline costs: 67%
+  [both     ] cost of comorbidity mean +3.17 (range +1.48 to +7.15); profiles whose plan is also cheapest at baseline costs: 65%
+
+Combined (timing + model), 40 random cost draws:
+  [none     ] cost of comorbidity mean +0.00 (range +0.00 to +0.00); profiles whose plan is also cheapest at baseline costs: 88%
+  [arthritis] cost of comorbidity mean +2.04 (range +0.51 to +5.57); profiles whose plan is also cheapest at baseline costs: 84%
+  [insomnia ] cost of comorbidity mean +1.78 (range +0.46 to +3.26); profiles whose plan is also cheapest at baseline costs: 85%
+  [both     ] cost of comorbidity mean +3.83 (range +1.66 to +8.46); profiles whose plan is also cheapest at baseline costs: 81%
